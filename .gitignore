@@ -1,0 +1,20 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+# macOS
+.DS_Store
+# Node
+node_modules/
+# Logs and temporary files
+*.log
+# Backup archives
+backups/*.tar.gz
+backups/*.db
+# VS Code
+.vscode/
+# System files
+Thumbs.db

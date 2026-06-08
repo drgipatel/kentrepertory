@@ -1,0 +1,14 @@
+[Unit]
+Description=Kent Repertory Application
+After=network.target
+
+[Service]
+Type=simple
+User=drgipatel
+WorkingDirectory=/Volume4/volume4_nvme/kentsrepertory/src/kentrepertory
+Environment="PATH=/Volume4/volume4_nvme/kentsrepertory/src/kentrepertory/venv/bin"
+ExecStart=/Volume4/volume4_nvme/kentsrepertory/src/kentrepertory/venv/bin/python backend/main.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
